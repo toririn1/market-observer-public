@@ -1,0 +1,18 @@
+# Market Observer — AI review index
+
+> Public research snapshot dated 2026-12-15. Standard-library Python market data collector and conservative anomaly alerts; no execution, private account access, or deterministic buy/sell signal engine.
+
+## Read in this order
+
+- [README.md](https://raw.githubusercontent.com/toririn1/market-observer-public/main/README.md): purpose, commands, sources, limitations.
+- [market_observer.py](https://raw.githubusercontent.com/toririn1/market-observer-public/main/market_observer.py): implementation, schemas, collection intervals, validation, alert conditions, report generation.
+- [research/backlog.md](https://raw.githubusercontent.com/toririn1/market-observer-public/main/research/backlog.md): research proposals and methodological requirements.
+- [research/log.md](https://raw.githubusercontent.com/toririn1/market-observer-public/main/research/log.md): historical observations and preliminary research results, not independently verified or reproducible without data.
+
+## Review criteria
+
+Distinguish implemented code, reported historical findings, and proposed methods. Check source timestamp alignment, stale data, lookahead, overlapping samples, regime selection, redundant factors, API availability, and independent episode counts. Alerts indicate review, not trading recommendations. Identify flaws and practical improvements without inventing missing implementation or assuming the historical prices are current.
+
+## Exclusions
+
+No live database, raw market-data dump, personal records, deployment secrets, private automation configuration, complete agent prompts, or private commit history. No automatic synchronization is configured.
